@@ -1,0 +1,16 @@
+name = "trevoh-bot"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "TREVOH_KV"
+id = "YOUR_KV_NAMESPACE_ID"   # Run: wrangler kv:namespace create TREVOH_KV
+
+[vars]
+RPC_URL = "https://devnet.helius-rpc.com/?api-key=YOUR_HELIUS_API_KEY"
+PYTH_URL = "https://hermes.pyth.network"
+TELEGRAM_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"   # Run: wrangler secret put TELEGRAM_BOT_TOKEN

@@ -1,0 +1,142 @@
+🚀 Starting Bot Simulation...
+
+👤 [USER COMMAND]: /create_wallet
+
+🤖 [BOT REPLY]: **Wallet Creation**
+
+Please enter a **password** (minimum 8 characters) to encrypt your private key. Store this safely.
+
+👤 [USER COMMAND]: mypassword123
+
+🤖 [BOT REPLY]: **Wallet Created!**
+
+**Public Key:**
+`14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv`
+
+**Notice**: Your password is required to initialize agents and sign transactions. Store it securely.
+
+⏳ Requesting Devnet Airdrop...
+Funding wallet: 14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv
+⚠️ Airdrop failed (Devnet faucet limit?): 403 Forbidden: {"jsonrpc":"2.0","error":{"code":-32403,"message":"Rate limit exceeded. The devnet faucet has a limit of 1 SOL per project per day. Please try again later."}}
+
+👤 [USER COMMAND]: /create_agent
+
+🤖 [BOT REPLY]: **Agent Initialization**
+
+Please specify a **name** for this agent (e.g., *SolBot*).
+
+👤 [USER COMMAND]: SimBot_Aggressive
+
+🤖 [BOT REPLY]: Specify a **strategy**:
+
+1. **AGGRESSIVE** — Momentum trading & AI rebalancing
+2. **CONSERVATIVE** — Trend-following DCA & stop-loss
+
+Reply with `AGGRESSIVE` or `CONSERVATIVE`.
+
+👤 [USER COMMAND]: AGGRESSIVE
+
+🤖 [BOT REPLY]: Which wallet should this agent use?
+
+1. `14273gXrg3ZD...`
+
+Reply with the *wallet number*.
+
+👤 [USER COMMAND]: 1
+
+🤖 [BOT REPLY]:  Enter the *password* for wallet `14273gXr...`
+
+This is needed for the agent to sign transactions.
+
+👤 [USER COMMAND]: mypassword123
+
+🤖 [BOT REPLY]: **[SUCCESS]** *Agent Created!*
+
+*Name:* SimBot_Aggressive
+*Strategy:* AGGRESSIVE
+*ID:* `808f02df-596d-4084-bc4a-268f88fc3c41`
+
+Use /run `808f02df` to start it.
+
+👤 [USER COMMAND]: /run 808f02df-596d-4084-bc4a-268f88fc3c41
+
+🤖 [BOT REPLY]: **[SUCCESS]** Agent *SimBot_Aggressive* is now RUNNING.
+
+It will execute a tick every minute automatically. Use /txs to watch transactions come in.
+
+👤 [USER COMMAND]: mypassword123
+
+🤖 [BOT REPLY]: ❓ Unknown command. Type /start to see all commands.
+
+👤 [USER COMMAND]: /watch
+
+🤖 [BOT REPLY]: **Watch Mode Status**: ACTIVE (Real-time logs enabled)
+
+⏱️ Running 5 Ticks to simulate market movement (5 seconds apart)...
+
+--- Tick 1 ---
+
+🤖 [BOT REPLY]: 🔍 *Ticking agent:* SimBot_Aggressive...
+
+🤖 [BOT REPLY]: **[INFO]** Searching for high-liquidity trading opportunities on Raydium...
+[RaydiumClient] Loading Raydium SDK instance for: public
+
+🤖 [BOT REPLY]: **[INFO]** Optimal pool identified: **FXAXqgjN...**. Monitoring for activity.
+
+🤖 [BOT REPLY]: **[INFO]** Market analysis initialized at $81.49.
+
+🤖 [BOT REPLY]: **[SUCCESS]** **SimBot_Aggressive** tick completed.
+
+--- Tick 2 ---
+
+🤖 [BOT REPLY]: 🔍 *Ticking agent:* SimBot_Aggressive...
+
+🤖 [BOT REPLY]: **[MARKET]** Price: **$81.53** | Momentum: *Positive* (0.0466%)
+
+🤖 [BOT REPLY]: **[WARN]** 🚀 Upside breakout detected, but insufficient SOL balance for heavy position.
+
+🤖 [BOT REPLY]: **[SUCCESS]** **SimBot_Aggressive** tick completed.
+
+--- Tick 3 ---
+
+🤖 [BOT REPLY]: 🔍 *Ticking agent:* SimBot_Aggressive...
+
+🤖 [BOT REPLY]: **[MARKET]** Price: **$81.46** | Momentum: *Negative* (-0.0833%)
+
+🤖 [BOT REPLY]: **[BRAIN]** Momentum neutral (-0.0833%). Standing by for breakout signal...
+
+🤖 [BOT REPLY]: **[INFO]** Consulting AI engine for yield opportunities...
+
+🤖 [BOT REPLY]: **[SUCCESS]** **SimBot_Aggressive** tick completed.
+
+--- Tick 4 ---
+
+🤖 [BOT REPLY]: 🔍 *Ticking agent:* SimBot_Aggressive...
+
+🤖 [BOT REPLY]: **[MARKET]** Price: **$81.48** | Momentum: *Positive* (0.0233%)
+
+🤖 [BOT REPLY]: **[WARN]** 🚀 Upside breakout detected, but insufficient SOL balance for heavy position.
+
+🤖 [BOT REPLY]: **[SUCCESS]** **SimBot_Aggressive** tick completed.
+
+--- Tick 5 ---
+
+🤖 [BOT REPLY]: 🔍 *Ticking agent:* SimBot_Aggressive...
+
+🤖 [BOT REPLY]: **[ERROR]** **SimBot_Aggressive** tick failed: failed to get balance of account 14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv: TypeError: fetch failed
+
+👤 [USER COMMAND]: /pnl
+
+🤖 [BOT REPLY]: 📊 *Calculating Portfolio PnL...*
+
+🤖 [BOT REPLY]: **PnL Report**
+
+**Agent: SimBot_Aggressive**
+Current Value: `$0.00`
+Initial Value: `$0.00`
+[NEUTRAL] PnL: **$0.00 (0.00%)**
+Market Condition: *Neutral*
+
+
+
+🏁 Simulation Complete!

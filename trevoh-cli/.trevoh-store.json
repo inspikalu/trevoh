@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "id": "5c8e69ac-9c18-4ace-97e8-ccd7a2d91638",
+      "name": "TestBot-Final",
+      "strategy": "AGGRESSIVE",
+      "status": "STOPPED",
+      "createdAt": "2026-03-09T13:26:44.425Z",
+      "walletId": "766F3Kg8GsJkkjK1rCtx5hWQAMc2BJGTW4xZefWYfv7L"
+    }
+  ]
+}

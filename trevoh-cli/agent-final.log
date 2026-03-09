@@ -1,0 +1,17 @@
+
+████████╗██████╗ ███████╗██╗   ██╗ ██████╗ ██╗  ██╗
+╚══██╔══╝██╔══██╗██╔════╝██║   ██║██╔═══██╗██║  ██║
+   ██║   ██████╔╝█████╗  ██║   ██║██║   ██║███████║
+   ██║   ██╔══██╗██╔══╝  ╚██╗ ██╔╝██║   ██║██╔══██║
+   ██║   ██║  ██║███████╗ ╚████╔╝ ╚██████╔╝██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝  ╚═══╝   ╚═════╝ ╚═╝  ╚═╝
+           AGENTIC WALLET PROTOCOL 
+
+Failed to start agent 5c8e69ac-9c18-4ace-97e8-ccd7a2d91638: Error: Wallet not found
+    at WalletManager.getDecryptedKeypair (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/wallet/manager.js:89:19)
+    at AgentOrchestrator.startAgent (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/agents/orchestrator.js:62:49)
+    at Command.<anonymous> (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-cli/dist/index.js:439:45)
+    at Command.listener [as _actionHandler] (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-cli/node_modules/commander/lib/command.js:542:17)
+    at /home/inspiuser/Desktop/Bounties/trevoh/trevoh-cli/node_modules/commander/lib/command.js:1502:14
+    at /home/inspiuser/Desktop/Bounties/trevoh/trevoh-cli/node_modules/commander/lib/command.js:1383:33
+✘ Failed to start agent. Verify password and wallet linkage.

@@ -1,0 +1,57 @@
+{
+  "user:123456789:wallets": [
+    {
+      "id": "14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv",
+      "publicKey": "14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv",
+      "encryptedKey": "{\"salt\":\"67d9ac9a511f561c6eb382f794228871\",\"iv\":\"bdf80fc2ce95879aec9cbd02\",\"data\":\"0db2abfc8e79520ce4f5fdac5619eee4fcc4c80102c771bca59e349599578a4015dde343b92b7d5d433692d27662436d3b5d05268a5ebe9110f01ced28920394ea45f90a29589b16aa52f96f9f185a6a32e29c265deef8f9df129af94c71bbbb82f370559f381bae925bd85ee74caa3ce7ffc23f5a7f70cd12871af8a37ae9599f1247994fa576d651aa3df08b370e23\"}",
+      "createdAt": "2026-03-08T22:33:49.840Z"
+    }
+  ],
+  "user:123456789:agents": [
+    {
+      "id": "808f02df-596d-4084-bc4a-268f88fc3c41",
+      "name": "SimBot_Aggressive",
+      "strategy": "AGGRESSIVE",
+      "walletId": "14273gXrg3ZDqjpGLjBrmEeAe1Ksi2qyHv75nuSLwnQv",
+      "status": "RUNNING",
+      "createdAt": "2026-03-08T22:33:55.806Z",
+      "encryptedPassword": "{\"salt\":\"d928dd0351ef3d0322048e15cc46ce92\",\"iv\":\"2e953e3bc29b8d878b7c50c6\",\"data\":\"6ee1a9d0cd9511d3eac95e1c69725479447162c232f256632ad89bb16d\"}",
+      "initialValueUsd": 0
+    }
+  ],
+  "user:123456789:watchMode": true,
+  "user:123456789:last_cron_tick": "2026-03-08T22:34:41.214Z",
+  "user:123456789:state_Advanced Aggressive_808f02df-596d-4084-bc4a-268f88fc3c41": {
+    "lastPrice": 81.4830027,
+    "poolId": "FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM",
+    "targetMint": "USDCoctVLVnvTXBEuP9s8hntucdJokbo17RwHuNXemT",
+    "peakPortfolioValue": 0,
+    "isHalted": false
+  },
+  "user:123456789:transactions": [
+    {
+      "signature": "HEARTBEAT_1773009248463",
+      "type": "HEARTBEAT",
+      "status": "Active (AGGRESSIVE)",
+      "timestamp": "2026-03-08T22:34:08.463Z"
+    },
+    {
+      "signature": "HEARTBEAT_1773009256822",
+      "type": "HEARTBEAT",
+      "status": "Active (AGGRESSIVE)",
+      "timestamp": "2026-03-08T22:34:16.822Z"
+    },
+    {
+      "signature": "HEARTBEAT_1773009267622",
+      "type": "HEARTBEAT",
+      "status": "Active (AGGRESSIVE)",
+      "timestamp": "2026-03-08T22:34:27.622Z"
+    },
+    {
+      "signature": "HEARTBEAT_1773009276210",
+      "type": "HEARTBEAT",
+      "status": "Active (AGGRESSIVE)",
+      "timestamp": "2026-03-08T22:34:36.210Z"
+    }
+  ]
+}

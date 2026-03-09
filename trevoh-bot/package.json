@@ -1,0 +1,24 @@
+{
+    "name": "trevoh-bot",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "wrangler dev",
+        "deploy": "wrangler deploy",
+        "local": "npx tsx src/local.ts",
+        "build": "wrangler deploy --dry-run",
+        "cf-typegen": "wrangler types",
+        "set-webhook": "curl -X POST \"https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/setWebhook?url=$WORKER_URL\""
+    },
+    "dependencies": {
+        "@solana/web3.js": "^1.98.0",
+        "bs58": "^6.0.0",
+        "trevoh-sdk": "file:../trevoh-sdk"
+    },
+    "devDependencies": {
+        "@cloudflare/workers-types": "^4.20240208.0",
+        "tsx": "^4.21.0",
+        "typescript": "^5.3.3",
+        "wrangler": "^3.40.0"
+    }
+}

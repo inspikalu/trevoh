@@ -1,0 +1,22 @@
+{
+    "name": "trevoh-cli",
+    "version": "1.0.0",
+    "bin": {
+        "trevoh": "./bin/run.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "test": "echo \"Error: no test specified\" && exit 0"
+    },
+    "dependencies": {
+        "@solana/web3.js": "^1.98.4",
+        "chalk": "^5.6.2",
+        "commander": "^12.0.0",
+        "enquirer": "^2.4.1",
+        "trevoh-sdk": "file:../trevoh-sdk"
+    },
+    "devDependencies": {
+        "@types/bs58": "^4.0.4",
+        "@types/node": "^25.3.3"
+    }
+}

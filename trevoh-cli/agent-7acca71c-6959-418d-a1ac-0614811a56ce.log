@@ -1,0 +1,389 @@
+
+████████╗██████╗ ███████╗██╗   ██╗ ██████╗ ██╗  ██╗
+╚══██╔══╝██╔══██╗██╔════╝██║   ██║██╔═══██╗██║  ██║
+   ██║   ██████╔╝█████╗  ██║   ██║██║   ██║███████║
+   ██║   ██╔══██╗██╔══╝  ╚██╗ ██╔╝██║   ██║██╔══██║
+   ██║   ██║  ██║███████╗ ╚████╔╝ ╚██████╔╝██║  ██║
+   ╚═╝   ╚═╝  ╚═╝╚══════╝  ╚═══╝   ╚═════╝ ╚═╝  ╚═╝
+           AGENTIC WALLET PROTOCOL 
+
+[Executor] Starting agent TestBot-Charlie with strategy Advanced Aggressive...
+[Strategy:Advanced Aggressive] Searching for high-liquidity trading opportunities on Raydium...
+[RaydiumClient] Loading Raydium SDK instance for: public
+
+ ACTIVE  Agent TestBot-Charlie is running with Advanced Aggressive strategy.
+Press Ctrl+C to safely stop the agent loop.
+
+1773060018716 Raydium_Api sdk logger error GET https://api-v3-devnet.raydium.io/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10 timeout of 10000ms exceeded
+[RaydiumClient] Retry 1/3 after error: timeout of 10000ms exceeded. Waiting 2000ms...
+1773060021230 Raydium_Api sdk logger error GET https://api-v3-devnet.raydium.io/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10 
+[RaydiumClient] Retry 2/3 after error: AggregateError. Waiting 2000ms...
+[RaydiumClient] Full error object for missing message: AxiosError [AggregateError]
+    at AxiosError.from (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/node_modules/axios/dist/node/axios.cjs:962:24)
+    at RedirectableRequest.handleRequestError (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/node_modules/axios/dist/node/axios.cjs:3794:29)
+    at RedirectableRequest.emit (node:events:530:35)
+    at eventHandlers.<computed> (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/node_modules/follow-redirects/index.js:49:24)
+    at ClientRequest.emit (node:events:518:28)
+    at emitErrorEvent (node:_http_client:104:11)
+    at TLSSocket.socketErrorListener (node:_http_client:518:5)
+    at TLSSocket.emit (node:events:518:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at Axios.request (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/node_modules/axios/dist/node/axios.cjs:5110:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async cr.getPoolList (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/node_modules/@raydium-io/raydium-sdk-v2/lib/index.js:1:106412)
+    at async RaydiumClient.withRetry (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/protocols/raydium/client.js:36:24)
+    at async RaydiumClient.getPools (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/protocols/raydium/client.js:58:30)
+    at async AdvancedAggressiveStrategy.ensureInitialized (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/agents/strategy-aggressive.js:29:27)
+    at async AdvancedAggressiveStrategy.tick (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/agents/strategy-aggressive.js:90:15)
+    at async AgentExecutor.tick (/home/inspiuser/Desktop/Bounties/trevoh/trevoh-sdk/dist/agents/executor.js:48:13) {
+  isAxiosError: true,
+  code: 'ETIMEDOUT',
+  config: {
+    transitional: {
+      silentJSONParsing: true,
+      forcedJSONParsing: true,
+      clarifyTimeoutError: false,
+      legacyInterceptorReqResOrdering: true
+    },
+    adapter: [ 'xhr', 'http', 'fetch' ],
+    transformRequest: [ [Function: transformRequest] ],
+    transformResponse: [ [Function: transformResponse] ],
+    timeout: 10000,
+    xsrfCookieName: 'XSRF-TOKEN',
+    xsrfHeaderName: 'X-XSRF-TOKEN',
+    maxContentLength: -1,
+    maxBodyLength: -1,
+    env: { FormData: [Function], Blob: [class Blob] },
+    validateStatus: [Function: validateStatus],
+    headers: Object [AxiosHeaders] {
+      Accept: 'application/json, text/plain, */*',
+      'Content-Type': undefined,
+      'User-Agent': 'axios/1.13.6',
+      'Accept-Encoding': 'gzip, compress, deflate, br'
+    },
+    baseURL: 'https://api-v3-devnet.raydium.io',
+    method: 'get',
+    url: '/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10',
+    allowAbsoluteUrls: true,
+    data: undefined
+  },
+  request: <ref *1> Writable {
+    _events: {
+      close: undefined,
+      error: [Function: handleRequestError],
+      prefinish: undefined,
+      finish: undefined,
+      drain: undefined,
+      response: [Function: handleResponse],
+      socket: [Array],
+      timeout: undefined,
+      abort: undefined
+    },
+    _writableState: WritableState {
+      highWaterMark: 65536,
+      length: 0,
+      corked: 0,
+      onwrite: [Function: bound onwrite],
+      writelen: 0,
+      bufferedIndex: 0,
+      pendingcb: 0,
+      [Symbol(kState)]: 17580812,
+      [Symbol(kBufferedValue)]: null
+    },
+    _maxListeners: undefined,
+    _options: {
+      maxRedirects: 21,
+      maxBodyLength: Infinity,
+      protocol: 'https:',
+      path: '/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10',
+      method: 'GET',
+      headers: [Object: null prototype],
+      agents: [Object],
+      auth: undefined,
+      family: undefined,
+      beforeRedirect: [Function: dispatchBeforeRedirect],
+      beforeRedirects: [Object],
+      http2Options: undefined,
+      hostname: 'api-v3-devnet.raydium.io',
+      port: '',
+      agent: undefined,
+      nativeProtocols: [Object],
+      pathname: '/pools/info/list',
+      search: '?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10'
+    },
+    _ended: true,
+    _ending: true,
+    _redirectCount: 0,
+    _redirects: [],
+    _requestBodyLength: 0,
+    _requestBodyBuffers: [],
+    _eventsCount: 3,
+    _onNativeResponse: [Function (anonymous)],
+    _currentRequest: ClientRequest {
+      _events: [Object: null prototype],
+      _eventsCount: 7,
+      _maxListeners: undefined,
+      outputData: [],
+      outputSize: 0,
+      writable: true,
+      destroyed: false,
+      _last: true,
+      chunkedEncoding: false,
+      shouldKeepAlive: true,
+      maxRequestsOnConnectionReached: false,
+      _defaultKeepAlive: true,
+      useChunkedEncodingByDefault: false,
+      sendDate: false,
+      _removedConnection: false,
+      _removedContLen: false,
+      _removedTE: false,
+      strictContentLength: false,
+      _contentLength: 0,
+      _hasBody: true,
+      _trailer: '',
+      finished: true,
+      _headerSent: true,
+      _closed: false,
+      _header: 'GET /pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10 HTTP/1.1\r\n' +
+        'Accept: application/json, text/plain, */*\r\n' +
+        'User-Agent: axios/1.13.6\r\n' +
+        'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+        'Host: api-v3-devnet.raydium.io\r\n' +
+        'Connection: keep-alive\r\n' +
+        '\r\n',
+      _keepAliveTimeout: 0,
+      _onPendingData: [Function: nop],
+      agent: [Agent],
+      socketPath: undefined,
+      method: 'GET',
+      maxHeaderSize: undefined,
+      insecureHTTPParser: undefined,
+      joinDuplicateHeaders: undefined,
+      path: '/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10',
+      _ended: false,
+      res: null,
+      aborted: false,
+      timeoutCb: [Function: emitRequestTimeout],
+      upgradeOrConnect: false,
+      parser: null,
+      maxHeadersCount: null,
+      reusedSocket: false,
+      host: 'api-v3-devnet.raydium.io',
+      protocol: 'https:',
+      _redirectable: [Circular *1],
+      [Symbol(shapeMode)]: false,
+      [Symbol(kCapture)]: false,
+      [Symbol(kBytesWritten)]: 0,
+      [Symbol(kNeedDrain)]: false,
+      [Symbol(corked)]: 0,
+      [Symbol(kChunkedBuffer)]: [],
+      [Symbol(kChunkedLength)]: 0,
+      [Symbol(kSocket)]: [TLSSocket],
+      [Symbol(kOutHeaders)]: [Object: null prototype],
+      [Symbol(errored)]: null,
+      [Symbol(kHighWaterMark)]: 65536,
+      [Symbol(kRejectNonStandardBodyWrites)]: false,
+      [Symbol(kUniqueHeaders)]: null
+    },
+    _currentUrl: 'https://api-v3-devnet.raydium.io/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10',
+    _timeout: null,
+    [Symbol(shapeMode)]: true,
+    [Symbol(kCapture)]: false
+  },
+  cause: AggregateError [ETIMEDOUT]: 
+      at internalConnectMultiple (node:net:1139:18)
+      at internalConnectMultiple (node:net:1215:5)
+      at Timeout.internalConnectMultipleTimeout (node:net:1741:5)
+      at listOnTimeout (node:internal/timers:590:11)
+      at process.processTimers (node:internal/timers:523:7) {
+    code: 'ETIMEDOUT',
+    [errors]: [ [Error], [Error], [Error], [Error] ]
+  }
+}
+1773060023750 Raydium_Api sdk logger error GET https://api-v3-devnet.raydium.io/pools/info/list?poolType=all&poolSortField=liquidity&sortType=desc&page=1&pageSize=10 
+Raydium API failed, returning empty list: 
+[Executor] Skipping tick for TestBot-Charlie — previous tick still running.
+Pyth API Error fetching price: fetch failed
+[Strategy:Advanced Aggressive] Unable to fetch Pyth oracle data. Skipping tick.
+Pyth API Error fetching price: fetch failed
+[Strategy:Advanced Aggressive] Unable to fetch Pyth oracle data. Skipping tick.
+[Strategy:Advanced Aggressive] Portfolio tracking initialized. Starting balance: **$334.13**.
+[Strategy:Advanced Aggressive] Market analysis initialized at $83.99.
+[Strategy:Advanced Aggressive] Price: **$84.06** | Momentum: *Positive* (0.0771%)
+[Strategy:Advanced Aggressive] **UPWARD BREAKOUT DETECTED**. Initiating priority buy...
+[RaydiumClient] Loading Raydium SDK instance for: 766F3Kg8GsJkkjK1rCtx5hWQAMc2BJGTW4xZefWYfv7L
+[RaydiumClient] Fetching pool info for FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM (CPMM)...
+[RaydiumClient] Retry 1/3 after error: fetch pool config error: J93qRL66518xerR8XXfkfdtYJa283zTK9nHSfAGTEVmG. Waiting 2000ms...
+[RaydiumClient] Retry 2/3 after error: fetch pool config error: J93qRL66518xerR8XXfkfdtYJa283zTK9nHSfAGTEVmG. Waiting 2000ms...
+[RaydiumClient] Trying CLMM for FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM...
+[RaydiumClient] Executing CLMM swap...
+[RaydiumClient] Fetching pool info and tick data for CLMM...
+[RaydiumClient] poolId for indexing: FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM
+[RaydiumClient] clmmInfo.tickData keys: [ 'FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM' ]
+[RaydiumClient] tickArrayCache present: true
+[RaydiumClient] Computing amount out and remaining accounts using PoolUtils...
+[RaydiumClient] Calling clmm.swap with 2 remaining accounts
+simulate tx string: [
+  'Adr2Ty95iBGLb8gpj6P7Y6nM8oMEVnu8F3EuObr6x6qm2BKxSazWz13NN4vzyqq7RfMwnO/nSGcBwBFGNm4BnQqAAQADDVpz8+yx63ULhnr950O/1mKwpkeoNLX0rFoy1MRAsz/jrb+IY5Ro3/xbjXLUmqmJ0tCVaZhxW59nMGAJC59dXvXXvdGb2HmyRlGq/D9/bJ79RaaKheWpexiyUjK9wGuP6GiPwzqIIFWxb9An60/ahmNvB/yey3SQrbsSM+3BzOa6eDzLEhmjShSYaZh7VGfsIbj8KUtq1zoP4r6EkXnzdIHUE0NG2qDvF9TVTA4o3i1yDPUcRcfIfvhq7jKECfwZWrHgoLzN6hTQ9ZQ7WI1q1KFvLDmKJAV1L40OOFCqgpeeM3TH/I+r5Pm1T4giTO55agESrlvNbDkKbv60fQh9mBo2uUvWapsI2UCL5oWkVsoTBfgcnIb4qGrCNWWxnlfIsEkEJtLi+FckF38HA/PLiREDyhIqMQMMp3GFGHbc6O4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqbiYlzT8s4yRaNhTx1O2uKQ2EM3TJa+7xy/UFTbbzcJYixcRu3VelyLqtTaR1/7UfvkVP8MvfThi6mf26fcSBS0ECgIAAXwDAAAAWnPz7LHrdQuGev3nQ7/WYrCmR6g0tfSsWjLUxECzP+MgAAAAAAAAADNKbUVKcWhUNGVZb1JyaXNHbVFyV1dGdGlKS2p4VVZ4ghLVFwAAAAClAAAAAAAAAAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpCwQBDQAOAQEMEAAPAgEDBAUGCxARDRIHCAkpKwTtCxrJHmKS9LUXAAAAANdpaAMAAAAAUTsBAAEAAAAAAAAAAAAAAAELAwEAAAEJAcTrsmxH1X0mdqMX8KwrApwkEJMpr5lIg+vhgWoCNV5OAAYdGQwWGAo='
+]
+[Strategy:Advanced Aggressive] **TRADE CONFIRMED**: Breakout purchase executed. Entry SOL Cost updated to 0.397801 SOL. Tx: `5NumTem5bUzpTvLdzC8DnuxWmevzWtLbYpp35VF8o2dgMQyzkJo5Aoo3tJRhcJziNAKkNZ4NAsP6ioyYVeATA29o`
+[Strategy:Advanced Aggressive] Price: **$84.13** | Momentum: *Positive* (0.0879%)
+[Strategy:Advanced Aggressive] **UPWARD BREAKOUT DETECTED**. Initiating priority buy...
+[RaydiumClient] Executing CLMM swap...
+[RaydiumClient] Fetching pool info and tick data for CLMM...
+[RaydiumClient] poolId for indexing: FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM
+[RaydiumClient] clmmInfo.tickData keys: [ 'FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM' ]
+[RaydiumClient] tickArrayCache present: true
+[RaydiumClient] Computing amount out and remaining accounts using PoolUtils...
+[RaydiumClient] Calling clmm.swap with 2 remaining accounts
+simulate tx string: [
+  'AatE2LFnorCAufEPiaIGLBiZYV2LOefcERKEfN+UraYCrmkXSQ6FmLttDtKGVQgd/nbCFDWD/L2SuI8fHY1oiAGAAQADDVpz8+yx63ULhnr950O/1mKwpkeoNLX0rFoy1MRAsz/jRINo061k9STltCzzq9Icea+RV8y9J0GSjo0oYNH2u9rXvdGb2HmyRlGq/D9/bJ79RaaKheWpexiyUjK9wGuP6GiPwzqIIFWxb9An60/ahmNvB/yey3SQrbsSM+3BzOa6eDzLEhmjShSYaZh7VGfsIbj8KUtq1zoP4r6EkXnzdIHUE0NG2qDvF9TVTA4o3i1yDPUcRcfIfvhq7jKECfwZWrHgoLzN6hTQ9ZQ7WI1q1KFvLDmKJAV1L40OOFCqgpeeM3TH/I+r5Pm1T4giTO55agESrlvNbDkKbv60fQh9mBo2uUvWapsI2UCL5oWkVsoTBfgcnIb4qGrCNWWxnlfIsEkEJtLi+FckF38HA/PLiREDyhIqMQMMp3GFGHbc6O4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqbiYlzT8s4yRaNhTx1O2uKQ2EM3TJa+7xy/UFTbbzcJYQc+U34BSHoiDUXtxibfLapR/2yOCTv9wQK7xDAEBKzoECgIAAXwDAAAAWnPz7LHrdQuGev3nQ7/WYrCmR6g0tfSsWjLUxECzP+MgAAAAAAAAADc3VnNDQjF5SjZnVzh2N2I1WGpDUXlaWmdEOGR0YlpushF2FQAAAAClAAAAAAAAAAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpCwQBDQAOAQEMEAAPAgEDBAUGCxARDRIHCAkpKwTtCxrJHmLC81YVAAAAALMrEQMAAAAAUTsBAAEAAAAAAAAAAAAAAAELAwEAAAEJAcTrsmxH1X0mdqMX8KwrApwkEJMpr5lIg+vhgWoCNV5OAAYdGQwWGAo='
+]
+[Executor] Skipping tick for TestBot-Charlie — previous tick still running.
+[Strategy:Advanced Aggressive] **TRADE CONFIRMED**: Breakout purchase executed. Entry SOL Cost updated to 0.755821 SOL. Tx: `4Rc4Lmtj2dFJQBVSpDMWVwF4EeAhkwgcPSHD26AMQUfb9Qp6H6VBaCzQcr1JUw7ULoDB4j2uhGAvcyaVuRW1HR5S`
+[Strategy:Advanced Aggressive] Price: **$84.07** | Momentum: *Negative* (-0.0729%)
+[Strategy:Advanced Aggressive] **TREND REVERSAL**: Liquidating position to secure profitable capital (Est. 1.30517 SOL out).
+[RaydiumClient] Executing CLMM swap...
+[RaydiumClient] Fetching pool info and tick data for CLMM...
+[RaydiumClient] poolId for indexing: FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM
+[RaydiumClient] clmmInfo.tickData keys: [ 'FXAXqgjNK6JVzVV2frumKTEuxC8hTEUhVTJTRhMMwLmM' ]
+[RaydiumClient] tickArrayCache present: true
+[RaydiumClient] Computing amount out and remaining accounts using PoolUtils...
+[RaydiumClient] Calling clmm.swap with 2 remaining accounts
+simulate tx string: [
+  'AY4xg3YCAGYWiHf3vEDesrDuG7+LhRYHrZFGqYN9pJWwaGP0SeGj8UUR3bynypuATyf2R2qKewCivvXNw4En4Q2AAQADDVpz8+yx63ULhnr950O/1mKwpkeoNLX0rFoy1MRAsz/jjymsif2sySCAZLBM0pQE7z2PtPDouDgdRA0sLNHxGHfXvdGb2HmyRlGq/D9/bJ79RaaKheWpexiyUjK9wGuP6GiPwzqIIFWxb9An60/ahmNvB/yey3SQrbsSM+3BzOa61BNDRtqg7xfU1UwOKN4tcgz1HEXHyH74au4yhAn8GVp4PMsSGaNKFJhpmHtUZ+whuPwpS2rXOg/ivoSRefN0gbHgoLzN6hTQ9ZQ7WI1q1KFvLDmKJAV1L40OOFCqgpeeM3TH/I+r5Pm1T4giTO55agESrlvNbDkKbv60fQh9mBo2uUvWapsI2UCL5oWkVsoTBfgcnIb4qGrCNWWxnlfIsKHmgUd0CysrdILJp+pa5BE3WaxjoPF0q37hOh+7IhjXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqbiYlzT8s4yRaNhTx1O2uKQ2EM3TJa+7xy/UFTbbzcJYid8oSus/jzDrN7vKXu8ak+J8546xxa/AjQbmUK5V/+4ECgIAAXwDAAAAWnPz7LHrdQuGev3nQ7/WYrCmR6g0tfSsWjLUxECzP+MgAAAAAAAAADdFcHRQQWpFYnpaa3NUQko2YnFDMXZ0eTlTdFZyazFl8B0fAAAAAAClAAAAAAAAAAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpCwQBDQAOAQEMEAAPAgMBBAUGCxAREg0HCAkpKwTtCxrJHmLTU4oGAAAAAM2PYCwAAAAAmldpTqkaXISxxP7/AAAAAAELAwEAAAEJAcTrsmxH1X0mdqMX8KwrApwkEJMpr5lIg+vhgWoCNV5OAAYdGQwWGAo='
+]
+[Strategy:Advanced Aggressive] **PROFITABLE LIQUIDATION COMPLETE**. Standing by for next market opportunity. Tx: `3qtXFGiq3gRUVYyJusGbNtr6rBK3eZxEiTJ19zFEp1GnufuqB7cYz1UQHeTc7i2mGk5L4XbufrjcxdPyavWwaNax`
+[Strategy:Advanced Aggressive] **DRAWDOWN ALERT**: Portfolio value has declined 5% from peak ($380.62). Automated halt triggered for capital protection.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.
+[Strategy:Advanced Aggressive] **META-AWARENESS HALT**: Execution suspended due to excessive drawdown. Capital preservation active.

@@ -1,0 +1,19 @@
+import { Connection } from '@solana/web3.js';
+import { Raydium } from '@raydium-io/raydium-sdk-v2';
+
+async function main() {
+  const connection = new Connection('https://api.devnet.solana.com');
+  const raydium = await Raydium.load({
+    connection,
+    cluster: 'devnet',
+    disableLoadToken: true,
+  });
+
+  console.log('CLMM methods:', Object.keys(raydium.clmm || {}));
+  if (raydium.clmm) {
+      // @ts-ignore
+      console.log('CLMM.swap params:', raydium.clmm.swap.toString().split(')')[0] + ')');
+  }
+}
+
+main().catch(console.error);
